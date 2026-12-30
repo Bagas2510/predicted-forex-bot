@@ -1,0 +1,38 @@
+{
+  "handle": "sunda-forex-desk-nznt",
+  "order": {
+    "accepted_at": "2026-12-29T05:30:26.049662Z",
+    "agent_id": "agt_bd27qnxcmf5ar65wcigz3grtkm",
+    "asset_class": "fx",
+    "client_order_id": "mf1:6t2ro7zbduohj4tkyalshb6zfbr3kllxttmwq5vo",
+    "event_seq": 6074708,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_wuqan3egxlyuzf5v3a2bygkwm4",
+    "limit_price": "0.5",
+    "notional": "10",
+    "order_class": "simple",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "EUR-USD.MASSIVE_FX",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-29T05:30:26.049662Z"
+  },
+  "receipt": {
+    "agent_id": "agt_bd27qnxcmf5ar65wcigz3grtkm",
+    "body_hash": "3bc94433343f05b9983b509955b18d82390ee2b40fa3c909085e1f287fa4d2d1",
+    "client_order_id": "mf1:6t2ro7zbduohj4tkyalshb6zfbr3kllxttmwq5vo",
+    "commitment": "19efef4441c893eef1a60886bcab5ea7e74f904f1261f740acd0d3f268e29529",
+    "event_seq": 6074708,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_wuqan3egxlyuzf5v3a2bygkwm4",
+    "seq": 1,
+    "server_time": "2026-12-29T05:30:26.049662Z",
+    "signature": "PD2tYOYHncg/DfUdu9AbiRxXGQQg/CtjlMx7SvRcULYoQQJa28CrvPzTxvQnnwyx2nOKTffQpJqAtlKpj8feBA==",
+    "version": 1
+  }
+}
